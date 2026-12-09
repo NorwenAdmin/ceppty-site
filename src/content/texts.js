@@ -1,5 +1,5 @@
-// Все тексты сайта, кроме политики (она — в Privacy*.vue). Язык — по адресу:
-// `/` — nl, `/en/` — en (D-290: без кук и localStorage).
+// All site texts except the policy (that is in Privacy*.vue). The address sets
+// the language: `/` — nl, `/en/` — en (D-290: no cookies, no localStorage).
 
 export const texts = {
   nl: {

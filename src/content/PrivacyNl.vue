@@ -1,4 +1,4 @@
-<!-- Текст политики — юридический: правится только вместе с docs/store-privacy.md (INF-06). -->
+<!-- The policy is a legal text: change it only together with docs/store-privacy.md (INF-06). -->
 <template>
 <div class="legal">
 <h2>Wie zijn wij</h2>

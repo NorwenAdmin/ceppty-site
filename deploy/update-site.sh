@@ -1,7 +1,7 @@
 #!/bin/sh
-# Обновление ceppty.nl на VPS (D-270): сервер сам забирает `main` из
-# публичного репозитория, собирает и подменяет сайт. Ключей не нужно.
-# Запускается таймером `ceppty-site.timer` от пользователя `ceppty`.
+# Updates ceppty.nl on the VPS (D-270): the server pulls `main` from the
+# public repository, builds the site and swaps it in. No keys needed.
+# Run by the `ceppty-site.timer` timer as the `ceppty` user.
 set -eu
 
 REPO=https://github.com/NorwenAdmin/ceppty-site.git
@@ -20,6 +20,6 @@ fi
 git reset --quiet --hard origin/main
 npm ci --silent --no-audit --no-fund
 npm run --silent build
-# Новые файлы — сначала, старые убираются в конце: сайт не пропадает посреди обновления.
+# New files first, old ones removed last: the site never disappears mid-update.
 rsync -a --delay-updates --delete-after dist/ "$OUT/"
-echo "ceppty.nl обновлён до $(git rev-parse --short HEAD)"
+echo "ceppty.nl updated to $(git rev-parse --short HEAD)"
