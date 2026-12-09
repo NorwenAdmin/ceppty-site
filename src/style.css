@@ -40,7 +40,7 @@ p { margin: 0; }
 .section { padding-block: 96px; display: flex; flex-direction: column; gap: 40px; }
 .section-title { font-size: clamp(36px, 5vw, 56px); letter-spacing: -1px; }
 
-/* Шапка */
+/* Header */
 .site-header { background: var(--violet); color: #fff; }
 .header-row { height: 84px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .brand { display: flex; align-items: center; gap: 12px; color: #fff; text-decoration: none; font: 900 28px var(--display); }
@@ -55,7 +55,7 @@ p { margin: 0; }
 .lang-pill { color: #fff; text-decoration: none; border: 2px solid rgba(255, 255, 255, .6); border-radius: 999px; padding: 6px 14px; }
 .lang-pill:hover { color: var(--violet); background: #fff; }
 
-/* Первый экран */
+/* Hero */
 .hero, .page-hero { position: relative; overflow: hidden; background: var(--violet); color: #fff; }
 .hero { padding-block: 56px 0; }
 .blob { position: absolute; border-radius: 50%; pointer-events: none; }
@@ -70,12 +70,12 @@ p { margin: 0; }
 .ticks li { display: flex; align-items: center; gap: 6px; }
 .ticks svg { color: var(--yellow); }
 
-/* Места под значки магазинов */
+/* Store badge slots */
 .badges { display: flex; flex-wrap: wrap; gap: 14px; }
 .badge-slot { width: 200px; height: 64px; border-radius: 14px; border: 2px dashed rgba(255, 255, 255, .75); background: rgba(255, 255, 255, .12); display: flex; align-items: center; justify-content: center; }
 .badge-label { font-size: 13px; font-weight: 700; letter-spacing: .04em; color: #fff; opacity: .9; }
 
-/* Телефон */
+/* Phone */
 .phone { justify-self: center; width: 330px; max-width: 100%; aspect-ratio: 1 / 2; border-radius: 48px; background: var(--ink); padding: 14px; transform: rotate(4deg) translateY(40px); box-shadow: 0 30px 60px rgba(29, 19, 48, .35); }
 .phone-screen { height: 100%; border-radius: 36px; background: var(--ground); color: var(--ink); padding: 28px 20px; display: flex; flex-direction: column; gap: 12px; }
 .phone-month { font: 900 22px var(--display); }
@@ -88,7 +88,7 @@ p { margin: 0; }
 .phone-price { font-weight: 800; }
 .phone-button { margin-top: auto; height: 56px; border-radius: 999px; background: var(--violet); color: #fff; display: flex; align-items: center; justify-content: center; gap: 10px; font-weight: 800; }
 
-/* Шаги */
+/* Steps */
 .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .step { border-radius: var(--radius-l); padding: 40px; display: flex; flex-direction: column; gap: 14px; min-height: 300px; transition: transform .25s ease; }
 .step:hover { transform: translateY(-6px) rotate(-.5deg); }
@@ -99,7 +99,7 @@ p { margin: 0; }
 .mint { background: var(--mint); }
 .pink { background: var(--pink); }
 
-/* Приватность на главной */
+/* Privacy on the home page */
 .privacy-band { margin-top: 0; border-radius: 48px; background: var(--ink); color: #fff; padding: clamp(32px, 6vw, 80px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 56px; align-items: center; }
 .privacy-text { display: flex; flex-direction: column; gap: 20px; }
 .privacy-text h2 { font-size: clamp(36px, 5vw, 56px); line-height: 1.02; letter-spacing: -1px; }
@@ -120,7 +120,7 @@ p { margin: 0; }
 .ah h3 { font-size: 28px; }
 .ah p { color: var(--ink-soft); font-size: 18px; }
 
-/* Подвал */
+/* Footer */
 .site-footer { background: var(--violet); color: #fff; padding-block: 56px; }
 .footer-row { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; flex-wrap: wrap; }
 .footer-brand { display: flex; flex-direction: column; gap: 8px; color: var(--violet-soft); font-size: 15px; }
@@ -129,7 +129,7 @@ p { margin: 0; }
 .site-footer a { color: #fff; }
 .footer-nav { display: flex; gap: 24px; font-weight: 700; }
 
-/* Внутренние страницы */
+/* Inner pages */
 .page-hero { padding-block: 64px 80px; }
 .page-hero-text { position: relative; display: flex; flex-direction: column; gap: 16px; }
 .page-hero h1 { font-size: clamp(40px, 6vw, 68px); line-height: 1; letter-spacing: -1px; max-width: 14em; }

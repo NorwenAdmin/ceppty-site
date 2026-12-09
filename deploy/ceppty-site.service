@@ -1,11 +1,11 @@
 [Unit]
-Description=Обновить ceppty.nl из GitHub
+Description=Update ceppty.nl from GitHub
 Wants=network-online.target
 After=network-online.target
 
 [Service]
 Type=oneshot
 User=ceppty
-# У системного пользователя может не быть домашней папки — кэш npm и git здесь.
+# The system user may have no home directory — npm and git cache goes here.
 Environment=HOME=/srv/ceppty/.home
 ExecStart=/srv/ceppty/update-site.sh

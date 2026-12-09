@@ -6,7 +6,7 @@ import { pathFor } from './routes.js'
 
 const origin = 'https://ceppty.nl'
 
-/// Язык и тексты страницы по адресу; заголовок, описание и hreflang — в <head>.
+/// Page language and texts from the address; title, description and hreflang go into <head>.
 export function useLang(page) {
   const route = useRoute()
   const lang = computed(() => route.meta.lang ?? 'nl')

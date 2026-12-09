@@ -1,5 +1,5 @@
 [Unit]
-Description=Проверять обновления ceppty.nl каждые 5 минут
+Description=Check for ceppty.nl updates every 5 minutes
 
 [Timer]
 OnBootSec=1min

@@ -1,6 +1,6 @@
 <script setup>
-// Места под официальные значки App Store и Google Play: файлы значков
-// ставит владелец, когда приложение появится в магазинах (US-112).
+// Slots for the official App Store and Google Play badges: the owner adds
+// the badge files once the app is in the stores (US-112).
 defineProps({ t: Object })
 </script>
 
